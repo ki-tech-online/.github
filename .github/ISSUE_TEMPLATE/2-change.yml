@@ -1,0 +1,46 @@
+name: "💡 Ask for a change"
+description: A new feature, or a change to how something works or looks.
+title: "Change: "
+labels: ["change"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      description: Describe it the way the person using it would see it.
+      placeholder: When a session is full, show a "Join the reserve list" button instead of hiding the session.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? Who is it for?
+      placeholder: Players keep messaging to ask if they can still get in.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How will we know it's done?
+      description: One or two things we can check.
+      placeholder: A full session shows the button. Tapping it adds me to the reserve list.
+    validations:
+      required: false
+  - type: dropdown
+    id: when
+    attributes:
+      label: How soon?
+      options:
+        - Must have before launch
+        - Should have
+        - Nice to have
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Sketches, screenshots, links
+      description: Drag pictures here, or paste links.
+    validations:
+      required: false

@@ -1,0 +1,39 @@
+name: "⚖️ We need to decide"
+description: A question the team has to answer before work can go on.
+title: "Decide: "
+labels: ["decision"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      placeholder: Should sessions that aren't open for booking yet show on the home screen?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: The options
+      description: One line each. Add what's good and bad about each if you know.
+      placeholder: |
+        A. Hide them until booking opens (how it works today)
+        B. Show them greyed out, with "Opens soon"
+    validations:
+      required: true
+  - type: textarea
+    id: blocked
+    attributes:
+      label: What is waiting on this?
+    validations:
+      required: false
+  - type: input
+    id: who
+    attributes:
+      label: Who needs to have a say?
+      placeholder: The team, then the client
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        **When it's settled:** write the answer as the last comment, starting with **Decided:**, update the spec, and close this.

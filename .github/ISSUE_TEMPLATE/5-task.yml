@@ -1,0 +1,17 @@
+name: "🧩 Task"
+description: A piece of work that is neither a bug nor a change (setup, accounts, releases, clean-up).
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What we can check to call it finished.
+    validations:
+      required: false

@@ -1,0 +1,52 @@
+name: "🐞 Report a bug"
+description: Something is broken or looks wrong.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Short answers are fine. A screenshot is worth more than a paragraph.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you see?
+      placeholder: I tapped Book and the page stayed blank.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+    validations:
+      required: false
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did you see it?
+      multiple: true
+      options:
+        - iPhone
+        - Android phone
+        - Web, on a computer
+        - Web, on a phone
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options:
+        - It blocks people (can't finish what they came to do)
+        - Annoying, but there is a way around it
+        - Small or cosmetic
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Screenshot or screen recording
+      description: Drag a picture or video into this box.
+    validations:
+      required: false

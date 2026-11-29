@@ -1,0 +1,42 @@
+name: "📣 The client asked for something"
+description: Log a request, a question or a promise from a call, a message or an email, so it doesn't get lost.
+title: "Client: "
+labels: ["from-client"]
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Who asked, when, and where?
+      placeholder: The owner, 29 Nov, voice note on WhatsApp
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: Their words
+      description: Paste the message, or write what they said as closely as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What we think they want
+    validations:
+      required: false
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Is it inside what we agreed to build?
+      options:
+        - "Yes, it's in the agreement"
+        - "No, it's extra (needs a price first)"
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Did they mention a date?
+      placeholder: Before the first Tuesday social in January
+    validations:
+      required: false
