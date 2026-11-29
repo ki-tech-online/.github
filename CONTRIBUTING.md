@@ -31,13 +31,13 @@ You never need git. Three things cover it:
 3. **Keep it small.** One issue, one pull request. Small ones get reviewed the same day.
 4. **Open a pull request** and write `Closes #42` in it, so the card moves by itself. Add a screenshot or a short recording for anything you can see.
 5. **Wait for green checks and one teammate's yes.** Then *Squash and merge* and delete the branch.
-6. **Never push straight to `main`.** `main` is what's online, or about to be.
+6. **Never push straight to `main`.** `main` is what's online, or about to be. GitHub won't stop you on our plan, so this one is on each of us.
 
 ## The board
 
 | Column | Means |
 |---|---|
-| **Inbox** | New. Nobody has looked at it yet. |
+| **Backlog** | New, or not started yet. Nobody is working on it. |
 | **Ready** | Clear enough to start. Has a priority. |
 | **In progress** | Someone's name is on it and they are working on it now. |
 | **In review** | A pull request is open and waiting for a teammate. |
